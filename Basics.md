@@ -1,7 +1,22 @@
 This wiki is about all things related to openpi setup in out lab.
 
 # Setup guidelines
-We have created a fork of openpi in our account. Clone this fork of openpi (ricebci/openpi) instead of the original so that we can manage the changes we make to openpi. Any projects using openpi should be kept separate from openpi with openpi being used as a library.
+We have created a fork of openpi in our account. Clone this fork of openpi (ricebci/openpi) instead of the original so that we can manage the changes we make to openpi. Any projects using openpi should be kept separate from openpi with openpi being used as a library. For now, clone ricebci/openpi in your own home folder repo and setup python to use it. The lab has its own local repo in `/projects/ns157/` and any changes we make shall be pushed to the repo which you can pull into your local repo and merge as you want.
+
+Suggested structure:
+```
+/projects/ns157
+|--lib
+|    |--openpi [lab's repo]
+|--robotics
+     |--<project related files>
+
+/home/<your home folder>
+|--lib
+|    |--openpi [your repo]
+|--project1
+     |--<project files>
+```
 
 # Openpi code-base structure
 This is the current understanding of openpi codebase.
